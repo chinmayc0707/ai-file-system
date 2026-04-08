@@ -1,0 +1,7 @@
+langchain
+langchain-ollama
+langchain-openai
+rich
+python-dotenv
+tiktoken
+requests
